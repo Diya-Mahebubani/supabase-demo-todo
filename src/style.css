@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 40px;
+}
+
+#app {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+input {
+  padding: 12px;
+  width: 65%;
+}
+
+button {
+  padding: 12px;
+  background: #3ecf8e;
+  border: none;
+  cursor: pointer;
+}
+
+li {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
